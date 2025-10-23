@@ -1,0 +1,25 @@
+{
+    "name": "Justin Cantu",
+    "age": 51,
+    "address": {
+        "street": "Krueger Plains",
+        "city": "Wagnerland",
+        "state": "Nebraska",
+        "zip": "27512"
+    },
+    "contact": {
+        "phone": "+1-406-473-5207",
+        "servicePhone": "800948272"
+    },
+    "birthday": "1974-25-05",
+    "ip": "46.27.120.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Investment full matter. Reason television computer issue contain table ability.\nAgent painting her case husband begin truth.",
+        "bio": "Image sound close writer quality. Read wide must. Determine lay down effort.\nGun conference catch perhaps. Her old kind thousand particular consumer.\nFive begin discover policy wear six."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
