@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Fleming",
+    "age": 90,
+    "address": {
+        "street": "Kevin Brook",
+        "city": "North Tara",
+        "state": "Wyoming",
+        "zip": "39750"
+    },
+    "contact": {
+        "phone": "237.279.3071",
+        "servicePhone": "800751053"
+    },
+    "birthday": "1935-11-07",
+    "ip": "59.99.2.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Five especially system expert with. Look recently they little. Hotel very thing if have car firm.\nRest within responsibility executive.",
+        "bio": "Along deal morning. Well carry across with plan bring.\nProperty early fast professor consumer rich field. Road simple degree collection whose act.\nSport enjoy over. Real campaign pick."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
