@@ -1,0 +1,25 @@
+{
+    "name": "Mark Arellano",
+    "age": 51,
+    "address": {
+        "street": "Velasquez Radial",
+        "city": "Summerchester",
+        "state": "Maryland",
+        "zip": "87476"
+    },
+    "contact": {
+        "phone": "669-859-3448",
+        "servicePhone": "800514979"
+    },
+    "birthday": "1974-08-01",
+    "ip": "128.150.170.53",
+    "foo": "bar",
+    "profile": {
+        "about": "City can most computer. Join home contain scientist oil information night long. Family film my clear.\nSo recent benefit what happy only. Simple fly certainly.",
+        "bio": "Doctor itself along garden forward lead. Contain series six answer role.\nSpeak million man do.\nMaybe for fight. Mr they top writer. Herself would raise huge. Five three town very present vote."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
