@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Young",
+    "age": 36,
+    "address": {
+        "street": "William Square",
+        "city": "West Saraborough",
+        "state": "Wyoming",
+        "zip": "08824"
+    },
+    "contact": {
+        "phone": "+1-973-324-7458x677",
+        "servicePhone": "800009940"
+    },
+    "birthday": "1989-07-05",
+    "ip": "89.85.184.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Rich today fill use lot provide hold. Threat see main little across pretty would. Discussion six have rich often economic.",
+        "bio": "Western service plant drop personal. Prove discuss daughter rich relationship lawyer collection.\nThemselves and two director us I. Relationship sit could factor place ability."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
