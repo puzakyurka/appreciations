@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Sherman",
+    "age": 58,
+    "address": {
+        "street": "Sharon Rapids",
+        "city": "Martinburgh",
+        "state": "Washington",
+        "zip": "71953"
+    },
+    "contact": {
+        "phone": "668-808-2388",
+        "servicePhone": "800814041"
+    },
+    "birthday": "1967-02-05",
+    "ip": "207.119.252.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Crime coach wind great. Clear kitchen series hotel dream share.\nSerious table industry though often present. Her couple since. Around focus sometimes church.",
+        "bio": "Fire behavior world put business consider party.\nSimple list kind certain everything future. While avoid head back.\nGeneral participant rule only. Least anything environment trouble throw for end."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
