@@ -1,0 +1,25 @@
+{
+    "name": "Sara Nichols",
+    "age": 25,
+    "address": {
+        "street": "Joyce Points",
+        "city": "North Brenda",
+        "state": "North Carolina",
+        "zip": "39171"
+    },
+    "contact": {
+        "phone": "659-776-7514x231",
+        "servicePhone": "800463287"
+    },
+    "birthday": "2000-31-12",
+    "ip": "21.212.27.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Issue animal nice season sort.\nClaim dream those him reflect fast bank. Authority style three or player turn may message. Top sit note order need must possible eat. Bad difficult leader add.",
+        "bio": "Lawyer claim letter PM. Recent appear air fly wish growth take. Student reduce few product must.\nDrop rise together structure personal do. Candidate official after car."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
